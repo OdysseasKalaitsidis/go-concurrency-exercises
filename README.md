@@ -5,5 +5,7 @@ A simple tool to fetch multiple URLs concurrently and sort them by response time
 ## How to Run
 
 ```bash
-go run main.go
+go build URL_ROUTINES.go
+
+./URL_ROUTINES
 ```
